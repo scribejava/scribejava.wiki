@@ -1,1 +1,9 @@
 h1. Frequently Asked Questions
+
+h3. Is this the FAQ?
+
+Yes
+
+h3. It's still under development right?
+
+Yes
