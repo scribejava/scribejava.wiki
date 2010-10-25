@@ -8,6 +8,16 @@ h3. Getting the required JARs
 
 2. Get Scribe's only dependency: [[commons-codec|http://commons.apache.org/codec/]]
 
+h3. NEW: Pull the dependencies from Maven
+
+If you're using maven (ivy or grape will do too) you can pull the dependencies directly from central adding this to your __pom.xml__ file:
+
+@<dependency>@
+  @<groupId>org.scribe</groupId>@
+  @<artifactId>scribe</artifactId>@
+  @<version>1.0.6</version>@
+@</dependency>@
+
 h3. Create the OAuthService object
 
 The @OAuthService@ is the one you use to sign your requests. You create it using Scribe's @ServiceBuilder@ like this:
