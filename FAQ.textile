@@ -1,0 +1,39 @@
+h1. Frequently Asked Questions
+
+h3. Can I use Scribe behind a proxy?
+
+Yes. Do this
+
+@System.setProperty("java.net.useSystemProxies", "true");@
+
+if that doesn't work, this website might provide some insight
+
+http://www.rgagnon.com/javadetails/java-0085.html
+
+h3. When will you support "INSERT_API_HERE" ?
+
+If it's a 1.0a Api, probably you can do it yourself by extending @Default10Api@ and defining the endpoints. If it has something weird, file a ticket and I'll see what I can do
+
+h3. Does Scribe support OAuth 2.0 ? And Facebook's Api ?
+
+Indeed we do sir! since 1.1.0
+
+h3. You are an idiot for using java http classes instead of apache commons http
+
+Maybe I am. But every time I started to think about commons, I preferred java http classes (they are not as bad as everyone thinks) over the extra dependencies that http commons imply.
+
+h3. Do you support XAuth ? What about OAuth WRAP ?
+
+No. These protocols differ quite a lot from OAuth 1 and 2. Although I'd love to make Scribe the de-facto library for all signing protocols, here it's not practical. You are better off using a dedicate library for those 2 (and other strange variations)
+
+h3. Your work is great! I'd be glad to support your efforts
+
+Seems there is no easy way in github to accept donations, and I'm too lazy to set something up. Just be good and help others if they need to, that should do.
+
+h3. Is there a mailing list ?
+
+No. Email me directly at fernandezpablo85 at gmail dot com
+
+h3. How do I get notified of releases/changes ?
+
+You can poll the donwloads page or follow me on twitter (@fernandezpablo)
