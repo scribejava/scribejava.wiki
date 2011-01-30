@@ -12,9 +12,8 @@ If something doesn't work for you, you must provide a failing executable example
 I'm not getting bitchier by the day, it's just that as the number of developers increase I just can't handle all the requests.
 
 I won't debug your whole project so please don't send me that. Thank you
+
 ***
-
-
 
 h3. Can I use Scribe behind a proxy?
 
