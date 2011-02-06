@@ -33,10 +33,6 @@ h3. Does Scribe support OAuth 2.0 ? And Facebook's Api ?
 
 Indeed we do sir! since 1.1.0
 
-h3. You are an idiot for using java http classes instead of apache commons http
-
-Maybe I am. But every time I started to think about commons, I preferred java http classes (they are not as bad as everyone thinks) over the extra dependencies that http commons imply.
-
 h3. Do you support XAuth ? What about OAuth WRAP ?
 
 No. These protocols differ quite a lot from OAuth 1 and 2. Although I'd love to make Scribe the de-facto library for all signing protocols, here it's not practical. You are better off using a dedicate library for those 2 (and other strange variations)
