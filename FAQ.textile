@@ -48,3 +48,5 @@ No. Email me directly at fernandezpablo85 at gmail dot com
 h3. How do I get notified of releases/changes ?
 
 You can poll the donwloads page or follow me on twitter (@fernandezpablo)
+
+h3. Does Scribe support jdk1.5 and jre1.5.  why myeclipse console show "Exception in thread "main" java.lang.UnsupportedClassVersionError: Bad version number in .class file"?
