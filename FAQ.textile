@@ -17,7 +17,11 @@ I won't debug your whole project so please don't send me that. Thank you
 
 h3. Can I use Scribe behind a proxy?
 
-Yes. Do this
+Yes.
+
+The most felxible way is to use "ProxySelector":http://download.oracle.com/javase/6/docs/technotes/guides/net/proxies.html (available from J2SE 5.0 onwards) in your application. This allows you to define multiple proxies depending on type of protocol, web address, etc.
+
+Other options include using the system defined proxy. To do so all you need to do is this:
 
 @System.setProperty("java.net.useSystemProxies", "true");@
 
