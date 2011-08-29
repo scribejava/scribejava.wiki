@@ -55,4 +55,4 @@ You can poll the downloads page or follow me on twitter (@fernandezpablo)
 
 h3. Does Scribe support jdk1.5 and jre1.5.  why myeclipse console show "Exception in thread "main" java.lang.UnsupportedClassVersionError: Bad version number in .class file"?
 
-I had the same problem and finally Build succeeded using jdk1.6. 
+Migrate to Scribe 1.2.2. Prior releases were compiled for JDK1.6. See https://github.com/fernandezpablo85/scribe-java/pull/146 for more details.
