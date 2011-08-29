@@ -55,4 +55,4 @@ You can poll the downloads page or follow me on twitter (@fernandezpablo)
 
 h3. Does Scribe support jdk1.5 and jre1.5?  Why do I get the error java.lang.UnsupportedClassVersionError: Bad version number in .class file"?
 
-If you are using JDK1.5, migrate to Scribe 1.2.2. Prior releases were compiled for JDK1.6. See https://github.com/fernandezpablo85/scribe-java/pull/146 for more details.
+If you are using JDK1.5, migrate to Scribe 1.2.2. Prior releases were compiled for JDK1.6. See "Issue #146":https://github.com/fernandezpablo85/scribe-java/pull/146 for more details.
