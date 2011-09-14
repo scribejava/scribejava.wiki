@@ -1,4 +1,4 @@
-h2. Getting Started With Scribe (AKA 'OAuth made so easy you grandma can do it')
+h2. Getting Started With Scribe (AKA 'OAuth made so easy your grandma can do it')
 
 In this tutorial we will walk through an example on how to use Scribe with Twitter.
 
