@@ -51,7 +51,7 @@ h2. Step Four: Get the access Token
 Now that you have (somehow) the verifier, you need to exchange your requestToken and verifier for an accessToken which is the one used to sign requests.
 
 ```java
-Verifier v = new Verifier("verifier you got from the user");
+Verifier verifier = new Verifier("verifier you got from the user");
 Token accessToken = service.getAccessToken(requestToken, verifier); // the requestToken you had from step 2
 ```
 
