@@ -1,0 +1,13 @@
+Scribe has been around for a while now and people have been modifying it at their will. Most of these changes were integrated on the main release, but others (for many reasons) can't be part of scribe.
+
+These are, however, very useful variations sometimes. So this is the place for them.
+
+**Note: I do not maintain any of these forks so if you need help with them please contact the owner of the repository directly.**
+
+## List
+
+### Thomas Bruyelle
+
+Thomas created a version of scribe that works with Facebook and Google 2.0 Apis
+
+https://github.com/tbruyelle/scribe-java/
