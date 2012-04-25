@@ -10,4 +10,4 @@ These are, however, very useful variations sometimes. So this is the place for t
 
 Thomas created a version of scribe that works with Facebook and Google 2.0 Apis
 
-https://github.com/tbruyelle/scribe-java/
+https://github.com/bistri/scribe-java/
