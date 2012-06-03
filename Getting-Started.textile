@@ -37,9 +37,12 @@ OAuthService service = new ServiceBuilder()
                            .callback("http://your.site.com/")
                            .build();
 ```
+
 h2. Step Two: Get the request token
 
-@Token requestToken = service.getRequestToken()@
+```java
+Token requestToken = service.getRequestToken()
+```
 
 Easy right?
 
@@ -49,7 +52,9 @@ Let's help your users authorize you app to do the OAuth calls.
 
 For this you need to redirect them to the following URL:
 
-@String authUrl = service.getAuthorizationUrl(requestToken)@
+```java
+String authUrl = service.getAuthorizationUrl(requestToken)
+```
 
 After this either the user will get a verifier code (if this is an OOB request) or you'll receive a redirect from Twitter with the verifier and the requestToken on it (if you provided a callbackUrl)
 
@@ -78,6 +83,20 @@ That's it! You already know everything you need to start building a cool OAuth a
 Good Luck!
 
 h2. Doubts - Comments
+
+It's really useful to use the debug function of scribe for troubleshoot. See:
+
+```java
+OAuthService service = new ServiceBuilder()
+                           .provider(TwitterApi.class)
+                           .apiKey("your_api_key")
+                           .apiSecret("your_api_secret")
+                           .callback("http://your.site.com/")
+                           .debug()
+                           .build();
+```
+
+That will print useful debug information to `System.out`, there's also an overloaded version that takes an `OutputStream`.
 
 email me at: 
 
