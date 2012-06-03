@@ -27,9 +27,16 @@ OAuthService service = new ServiceBuilder()
 ```
 Yup, that's it. :)
 
-The example uses OOB OAuth, if you want to pass a callbackUrl so that Twitter redirects you there just add
-a @callback("http://your_callback_url")@ call before @build()@
+The example uses OOB OAuth, if you want to pass a callbackUrl so that Twitter redirects you there just do:
 
+```java
+OAuthService service = new ServiceBuilder()
+                           .provider(TwitterApi.class)
+                           .apiKey("your_api_key")
+                           .apiSecret("your_api_secret")
+                           .callback("http://your.site.com/")
+                           .build();
+```
 h2. Step Two: Get the request token
 
 @Token requestToken = service.getRequestToken()@
