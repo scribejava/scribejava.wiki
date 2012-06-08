@@ -4,10 +4,16 @@ These are, however, very useful variations sometimes. So this is the place for t
 
 **Note: I do not maintain any of these forks so if you need help with them please contact the owner of the repository directly.**
 
-## List
+## Forks
 
-### Thomas Bruyelle
+### Facebook and Google 2.0 (Thomas Bruyelle)
 
 Thomas created a version of scribe that works with Facebook and Google 2.0 Apis
 
 https://github.com/bistri/scribe-java/
+
+###  Layer 7 OAuth Toolkit (cdryden)
+
+Layer 7 OAuth Toolkit. Enables users to provide the connection information at runtime using a properties file.
+
+https://github.com/cdryden/scribe-java
