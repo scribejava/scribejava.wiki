@@ -1,6 +1,15 @@
 h1. Frequently Asked Questions
 
 ***
+h2. How do I [post a tweet, get google+ credentials, share LinkedIn network updates, etc] ?
+
+I don't know. I'm not developer support for any of those companies (or others). I've just created a library that signs http requests. 
+
+Please don't ask me how to do X with Api Y, I just don't know, don't care and most likely don't have time to search the Api documentation for you. 
+
+Yes this is me being rude, but after 2 years straight of answering these questions over email, I'm done. I won't even reply to an email saying "do you know how can I get my facebook friends, look, here's my eclipse project attached" plus a 10mb zip file. You can call me dick or whatever you want. I can live with that.
+
+***
 h2. About Issues (This is important)
 
 h3. Features / Fixes
