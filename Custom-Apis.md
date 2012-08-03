@@ -1,17 +1,19 @@
-h2. How to work with other Apis
+## How to work with other Apis
 
 You probably will have to work with an api that's not supported out of the box by Scribe. This is almost as easy, you'll just gonna need to create a simple class.
 
-h2. Creating your Api class
+Creating your Api class
 
 Let's suppose you want to work with a 1.0a provider called Jimbo, it's api has the following endpoints:
 
+```
 request token: http://jimbo.com/oauth/request_token
 access token: http://jimbo.com/oauth/access_token
 authorize: http://jimbo.com/oauth/authorize_jimbo?token=<your token here>
+```
 
 Scribe does not support it out of the box so naturally, you panic. Don't. The only thing you need to do is make your JimboApi.class like this:
-<pre><code>
+```java
 public class JimboApi extends DefaultApi10a
 {
   private static final String AUTHORIZE_URL = "http://jimbo.com/oauth/authorize?token=%s";
@@ -35,19 +37,19 @@ public class JimboApi extends DefaultApi10a
   }
   
 }
-</code></pre>
+```
 
-h2. Create the Jimbo service
+## Create the Jimbo service
 
-<pre><code>
+```java
  OAuthService service = new ServiceBuilder()
                                 .provider(JimboApi.class)
                                 .apiKey("6icbcAXyZx67r8uTAUM5Qw")
                                 .apiSecret("SCCAdUUc6LXxiazxH3N0QfpNUvlUy84mZ2XZKiv39s")
                                 .build();
-</code></pre>
+```
 
-h2. That's (almost) it!
+## That's (almost) it!
 
 Well you got it! easy right? The last optional step is collaborating :)
 
