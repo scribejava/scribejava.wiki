@@ -20,6 +20,6 @@ https://github.com/cdryden/scribe-java
 
 ### Google 2.0 (Jalios http://www.jalios.com/)
 
-This a version of scribe that works with Google 2.0 APIs.
+This is a version of scribe that works with Google 2.0 APIs.
 
 https://github.com/Kobee1203/scribe-java
