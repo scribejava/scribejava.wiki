@@ -17,3 +17,9 @@ https://github.com/bistri/scribe-java/
 Layer 7 OAuth Toolkit. Enables users to provide the connection information at runtime using a properties file.
 
 https://github.com/cdryden/scribe-java
+
+### Google 2.0 (Jalios http://www.jalios.com/)
+
+This a version of scribe that works with Google 2.0 APIs.
+
+https://github.com/Kobee1203/scribe-java
