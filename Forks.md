@@ -6,6 +6,12 @@ These are, however, very useful variations sometimes. So this is the place for t
 
 ## Forks
 
+### Google 2.0 (Jalios http://www.jalios.com/)
+
+This is a version of scribe that works with Google 2.0 APIs, and provide specific Google parameters (access_type, approval_prompt ...).
+
+https://github.com/Kobee1203/scribe-java
+
 ### Facebook and Google 2.0 (Thomas Bruyelle)
 
 Thomas created a version of scribe that works with Facebook and Google 2.0 Apis
@@ -17,9 +23,3 @@ https://github.com/bistri/scribe-java/
 Layer 7 OAuth Toolkit. Enables users to provide the connection information at runtime using a properties file.
 
 https://github.com/cdryden/scribe-java
-
-### Google 2.0 (Jalios http://www.jalios.com/)
-
-This is a version of scribe that works with Google 2.0 APIs.
-
-https://github.com/Kobee1203/scribe-java
