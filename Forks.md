@@ -6,7 +6,7 @@ These are, however, very useful variations sometimes. So this is the place for t
 
 ## Forks
 
-### Google 2.0 (Jalios http://www.jalios.com/)
+### Google OAuth 2.0 (Jalios http://www.jalios.com/)
 
 This is a version of scribe that works with Google 2.0 APIs, and provide specific Google parameters (access_type, approval_prompt ...).
 
