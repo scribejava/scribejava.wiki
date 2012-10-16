@@ -32,7 +32,9 @@ a @callback("http://your_callback_url")@ call before @build()@
 
 h2. Step Two: Get the request token
 
-@Token requestToken = service.getRequestToken()@
+```java
+Token requestToken = service.getRequestToken()
+```
 
 Easy right?
 
@@ -42,7 +44,9 @@ Let's help your users authorize you app to do the OAuth calls.
 
 For this you need to redirect them to the following URL:
 
-@String authUrl = service.getAuthorizationUrl(requestToken)@
+```java
+String authUrl = service.getAuthorizationUrl(requestToken)
+```
 
 After this either the user will get a verifier code (if this is an OOB request) or you'll receive a redirect from Twitter with the verifier and the requestToken on it (if you provided a callbackUrl)
 
