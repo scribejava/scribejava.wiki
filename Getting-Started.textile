@@ -40,7 +40,7 @@ Easy right?
 
 h2. Step Three: Making the user validate your request token
 
-Let's help your users authorize you app to do the OAuth calls.
+Let's help your users authorize your app to do the OAuth calls.
 
 For this you need to redirect them to the following URL:
 
