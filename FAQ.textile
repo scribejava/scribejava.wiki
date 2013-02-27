@@ -12,6 +12,10 @@ Yes this is me being rude, but after 2 years straight of answering these questio
 ***
 h2. About Issues (This is important)
 
+h3. READ THIS FIRST
+
+https://github.com/fernandezpablo85/scribe-java/wiki/Scribe-scope-revised
+
 h3. Features / Fixes
 
 Please file a ticket for every feature/fix you want. The issue page acts as my TODO list, if it's not there it won't happen.
