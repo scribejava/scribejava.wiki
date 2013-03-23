@@ -44,7 +44,7 @@ http://www.rgagnon.com/javadetails/java-0085.html
 
 h3. When will you support "INSERT_API_HERE" ?
 
-If it's a 1.0a Api, probably you can do it yourself by extending @Default10Api@ and defining the endpoints. If it has something weird, file a ticket and I'll see what I can do
+You can implement your own API by extending @Default10Api@ or @Default20Api@ and defining the endpoints. If it has something weird, file a ticket and I'll see what I can do
 
 h3. Does Scribe support OAuth 2.0 ? And Facebook's Api ?
 
