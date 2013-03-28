@@ -49,6 +49,16 @@ public class JimboApi extends DefaultApi10a
                                 .build();
 ```
 
+The default signature type for Scribe uses the request's header.  If your API uses query string parameters for the signature, be sure to add: 
+
+```java
+
+.signatureType(SignatureType.QueryString)
+
+```
+
+after the apiSecret.
+
 ## That's (almost) it!
 
 Well you got it! easy right? The last optional step is collaborating :)
