@@ -59,8 +59,6 @@ The default signature type for Scribe uses the request's header.  If your API us
 
 after the apiSecret.
 
-## That's (almost) it!
+## That's it!
 
-Well you got it! easy right? The last optional step is collaborating :)
-
-You can create a pull request with your shiny new Jimbo api to make it part of Scribe so other developers can benefit from this too!
+Well you got it! easy right? 
