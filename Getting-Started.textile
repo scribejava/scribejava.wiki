@@ -6,7 +6,7 @@ For an executable example please go "here":https://github.com/fernandezpablo85/s
 
 h2. Step Zero: Install Scribe
 
-First of all, you need to install scribe. You either download the jar manually from the "downloads page":https://github.com/fernandezpablo85/scribe-java/releases and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
+First of all, you need to install scribe. You either download the jar manually from the "downloads page":http://mvnrepository.com/artifact/org.scribe/scribe and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
 
 ```xml
 <dependency>
