@@ -37,9 +37,9 @@ This is by far the most common pull request type. At first I wanted Scribe to wo
 ### Scribe is not getting any backwards incompatible change
 
 If your PR breaks (or adds, or deprecates, or whatever) the public api, 99.99% of the time **it will get rejected**. So please **ask** before spending hours of work in it.
-
+I do want to merge everything and keep everyone happy. But Scribe can't be all things. It can't even be many things. It has to be only one simple thing and that is a library that makes OAuth request singing dead simple.
 ## I'm sorry. 
 
-I do want to merge everything and keep everyone happy. But Scribe can't be all things. It can't even be *many* things. It has to be only one simple thing and that is **a library that makes OAuth request singing dead simple**.
+I do want to merge everything and keep everyone happy. But Scribe can't be all things. It can't even be *many* things. It has to be only one simple thing and that is **a library that makes OAuth request signing dead simple**.
 
 Sorry for closing your ticket or not merging your patch. And thank you.
