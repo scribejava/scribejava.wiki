@@ -20,7 +20,7 @@ h2. Step One: Create the OAuthService object
 
 ```java
 OAuthService service = new ServiceBuilder()
-                           .provider(TwitterApi.SSL.class)
+                           .provider(TwitterApi.class)
                            .apiKey("your_api_key")
                            .apiSecret("your_api_secret")
                            .build();
