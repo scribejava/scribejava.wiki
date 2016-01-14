@@ -2,11 +2,11 @@ h2. Getting Started With Scribe (AKA 'OAuth made so easy your grandma can do it'
 
 In this tutorial we will walk through an example on how to use Scribe with Twitter.
 
-For an executable example please go "here":https://github.com/fernandezpablo85/scribe-java/blob/master/src/test/java/org/scribe/examples/TwitterExample.java
+For an executable example please go "here":https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/main/java/com/github/scribejava/apis/TwitterApi.java
 
 h2. Step Zero: Install Scribe
 
-First of all, you need to install scribe. You either download the jar manually from the "downloads page":http://mvnrepository.com/artifact/org.scribe/scribe and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
+First of all, you need to install scribe. You either download the jar manually from the "downloads page":http://mvnrepository.com/artifact/com.github.scribejava/scribejava-apis and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
 
 ```xml
 <dependency>
