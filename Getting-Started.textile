@@ -11,7 +11,7 @@ First of all, you need to install scribe. You either download the jar manually f
 ```xml
 <dependency>
   <groupId>com.github.scribejava</groupId>
-  <artifactId>scribejava-core</artifactId>
+  <artifactId>scribejava-apis</artifactId>
   <version>2.1.0</version> // please use always the latest version
 </dependency>
 ```
