@@ -45,6 +45,7 @@ h3. When will you support "INSERT_API_HERE" ?
 It's impossible and it's not paid me to make and support myself all APIs you want.
 This is how it works:
 You can implement your own API by extending @Default10Api@ or @Default20Api@ and defining the endpoints. If it has something weird, file a ticket and I'll see what I can do.
+(You can start with https://github.com/scribejava/scribejava/wiki/Custom-Apis)
 And create the PullRequest pls. This is how all other APIs became available here, in ScribeJava.
 You should provide NewApiExample.java to test your PullRequest.
 Next, you will need to provide me user and test application credentials to run this example.
