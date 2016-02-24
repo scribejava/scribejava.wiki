@@ -1,29 +1,28 @@
-h2. Getting Started With Scribe (AKA 'OAuth made so easy your grandma can do it')
+h2. Getting Started With ScribeJava (AKA 'OAuth made so easy your grandma can do it')
 
-In this tutorial we will walk through an example on how to use Scribe with Twitter.
+In this tutorial we will walk through an example on how to use ScribeJava with Twitter.
 
-For an executable example please go "here":https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/main/java/com/github/scribejava/apis/TwitterApi.java
+For an executable example please go "here":https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/test/java/com/github/scribejava/apis/examples/TwitterExample.java
 
-h2. Step Zero: Install Scribe
+h2. Step Zero: Install ScribeJava
 
-First of all, you need to install scribe. You either download the jar manually from the "downloads page":http://mvnrepository.com/artifact/com.github.scribejava/scribejava-apis and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
+First of all, you need to install ScribeJava. You either download the jar manually from the "downloads page":http://mvnrepository.com/artifact/com.github.scribejava/scribejava-apis and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
 
 ```xml
 <dependency>
   <groupId>com.github.scribejava</groupId>
   <artifactId>scribejava-apis</artifactId>
-  <version>2.1.0</version> // please use always the latest version
+  <version>2.2.2</version> // please use always the latest version
 </dependency>
 ```
 
 h2. Step One: Create the OAuthService object
 
 ```java
-OAuthService service = new ServiceBuilder()
-                           .provider(TwitterApi.class)
+final OAuth10aService service = new ServiceBuilder()
                            .apiKey("your_api_key")
                            .apiSecret("your_api_secret")
-                           .build();
+                           .build(TwitterApi.instance());
 ```
 Yup, that's it. :)
 
@@ -33,7 +32,7 @@ a @callback("http://your_callback_url")@ call before @build()@
 h2. Step Two: Get the request token
 
 ```java
-Token requestToken = service.getRequestToken();
+final OAuth1RequestToken requestToken = service.getRequestToken();
 ```
 
 Easy right?
@@ -56,7 +55,7 @@ Now that you have (somehow) the verifier, you need to exchange your requestToken
 
 ```java
 Verifier v = new Verifier("verifier you got from the user");
-Token accessToken = service.getAccessToken(requestToken, v); // the requestToken you had from step 2
+final OAuth1AccessToken accessToken = service.getAccessToken(requestToken, v);
 ```
 
 h2. Step Five: Sign request
@@ -64,9 +63,9 @@ h2. Step Five: Sign request
 You are all set to make your first API call, so let's do it!
 
 ```java
-OAuthRequest request = new OAuthRequest(Verb.GET, "http://api.twitter.com/1/account/verify_credentials.xml");
+final OAuthRequest request = new OAuthRequest(Verb.GET, "https://api.twitter.com/1.1/account/verify_credentials.json", service);
 service.signRequest(accessToken, request); // the access token from step 4
-Response response = request.send();
+final Response response = request.send();
 System.out.println(response.getBody());
 ```
 
@@ -78,8 +77,4 @@ h2. Doubts - Comments
 
 email me at: 
 
-*fernandezpablo85@gmail.com*
-
-or ping me via Twitter at:
-
-"@fernandezpablo":http://twitter.com/fernandezpablo---
+*kullfar@gmail.com*
