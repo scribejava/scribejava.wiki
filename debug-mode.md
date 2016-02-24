@@ -5,12 +5,11 @@
 Usage is simple, just add the `debug()` call while you're creating the service like this:
 
 ```
-OAuthService service = new ServiceBuilder()
-                                .provider(TwitterApi.class)
+final OAuth10aService service = new ServiceBuilder()
                                 .apiKey("6icbcAXyZx67r8uTAUM5Qw")
                                 .apiSecret("SCCAdUUc6LXxiazxH3N0QfpNUvlUy84mZ2XZKiv39s")
                                 .debug() // here!
-                                .build();
+                                .build(TwitterApi.instance());
 ```
 
 Debug will output to `System.out` some interesting information that will help you find what's wrong.
