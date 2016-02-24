@@ -48,7 +48,7 @@ You can implement your own API by extending @Default10Api@ or @Default20Api@ and
 And create the PullRequest pls. This is how all other APIs became available here, in ScribeJava.
 You should provide NewApiExample.java to test your PullRequest.
 Next, you will need to provide me user and test application credentials to run this example.
-I do not have any opportunity to register myself in ALL API providers and register a test application.
+I do not have any opportunity to register myself in ALL API providers and to register a test application.
 (send them to that email https://github.com/scribejava/scribejava/blob/master/pom.xml#L48)
 
 
