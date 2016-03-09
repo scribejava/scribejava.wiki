@@ -74,6 +74,7 @@ h3. Does ScribeJava support jdk1.8 and jre1.8?
 Yep. But compiled for java7 for back compatibility
 
 h3. Where can I view javadoc online?
+
 try this link
 http://www.javadoc.io/doc/com.github.scribejava/scribejava-core
 It shows javadoc for any artifact, any version, hosted on the maven central
