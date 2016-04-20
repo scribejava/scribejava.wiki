@@ -16,6 +16,13 @@ First of all, you need to install ScribeJava. You either download the jar manual
 </dependency>
 ```
 
+Or for gradle:
+```gradle
+dependencies {
+    compile 'com.github.scribejava:scribejava-apis:2.5.3'
+}
+```
+
 h2. Step One: Create the OAuthService object
 
 ```java
