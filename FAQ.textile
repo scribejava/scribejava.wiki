@@ -50,7 +50,7 @@ And create the PullRequest pls. This is how all other APIs became available here
 You should provide NewApiExample.java to test your PullRequest.
 Next, you will need to provide me user and test application credentials to run this example.
 I do not have any opportunity to register myself in ALL API providers and to register a test application.
-(send them to that email https://github.com/scribejava/scribejava/blob/master/pom.xml#L48)
+(send them to that email https://github.com/scribejava/scribejava/blob/master/pom.xml#L49)
 
 
 h3. Does Scribe support OAuth 2.0 ? And Facebook's Api ?
