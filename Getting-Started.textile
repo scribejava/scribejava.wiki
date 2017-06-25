@@ -12,14 +12,14 @@ First of all, you need to install ScribeJava. You either download two jars manua
 <dependency>
   <groupId>com.github.scribejava</groupId>
   <artifactId>scribejava-apis</artifactId>
-  <version>3.2.0</version> // please use always the latest version
+  <version>4.1.1</version> // please use always the latest version
 </dependency>
 ```
 
 Or for gradle:
 ```gradle
 dependencies {
-    compile 'com.github.scribejava:scribejava-apis:3.2.0'
+    compile 'com.github.scribejava:scribejava-apis:4.1.1'
 }
 ```
 
@@ -71,7 +71,7 @@ You are all set to make your first API call, so let's do it!
 ```java
 final OAuthRequest request = new OAuthRequest(Verb.GET, "https://api.twitter.com/1.1/account/verify_credentials.json", service);
 service.signRequest(accessToken, request); // the access token from step 4
-final Response response = request.send();
+final Response response = service.execute(request);
 System.out.println(response.getBody());
 ```
 
