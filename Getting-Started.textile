@@ -4,6 +4,13 @@ In this tutorial we will walk through an example on how to use ScribeJava with T
 
 For an executable example please go "here":https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/test/java/com/github/scribejava/apis/examples/TwitterExample.java
 
+h2. Quick-run an example
+
+1. Install maven
+2. Replace sample keys and tokens with your real keys-tokens in e.g. `Vimeo20Example.java`
+3. Compile by ```mvn compiler:compile```
+4. Run the example by ```mvn exec:java -Dexec.mainClass="org.scribe.examples.Vimeo20Example" -Dexec.classpathScope=test test-compile exec:java```
+
 h2. Step Zero: Install ScribeJava
 
 First of all, you need to install ScribeJava. You either download two jars manually from the "downloads page":http://mvnrepository.com/artifact/com.github.scribejava/scribejava-apis and http://mvnrepository.com/artifact/com.github.scribejava/scribejava-core and include "apache commons codec":http://commons.apache.org/codec/, or just let maven take care of everything adding this to your pom.xml file:
