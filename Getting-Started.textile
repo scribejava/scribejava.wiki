@@ -19,7 +19,7 @@ First of all, you need to install ScribeJava. You either download two jars manua
 <dependency>
   <groupId>com.github.scribejava</groupId>
   <artifactId>scribejava-apis</artifactId>
-  <version>4.1.1</version> // please use always the latest version
+  <version>5.0.0</version> // please use always the latest version
 </dependency>
 ```
 
