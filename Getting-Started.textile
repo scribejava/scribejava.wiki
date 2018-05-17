@@ -75,7 +75,7 @@ h2. Step Five: Sign request
 You are all set to make your first API call, so let's do it!
 
 ```java
-final OAuthRequest request = new OAuthRequest(Verb.GET, "https://api.twitter.com/1.1/account/verify_credentials.json", service);
+final OAuthRequest request = new OAuthRequest(Verb.GET, "https://api.twitter.com/1.1/account/verify_credentials.json");
 service.signRequest(accessToken, request); // the access token from step 4
 final Response response = service.execute(request);
 System.out.println(response.getBody());
