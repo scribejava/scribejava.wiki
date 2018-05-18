@@ -19,14 +19,14 @@ First of all, you need to install ScribeJava. You either download two jars manua
 <dependency>
   <groupId>com.github.scribejava</groupId>
   <artifactId>scribejava-apis</artifactId>
-  <version>5.0.0</version> // please use always the latest version
+  <version>5.4.0</version> // please use always the latest version
 </dependency>
 ```
 
 Or for gradle:
 ```gradle
 dependencies {
-    compile 'com.github.scribejava:scribejava-apis:5.0.0'
+    compile 'com.github.scribejava:scribejava-apis:5.4.0'
 }
 ```
 
