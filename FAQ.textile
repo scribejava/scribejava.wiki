@@ -69,10 +69,6 @@ h3. Is there a mailing list ?
 
 No. Email me directly at https://github.com/scribejava/scribejava/blob/master/pom.xml#L48
 
-h3. Does ScribeJava support jdk1.8 and jre1.8?
-
-Yep. But compiled for java7 for back compatibility
-
 h3. Where can I view javadoc online?
 
 try this link
