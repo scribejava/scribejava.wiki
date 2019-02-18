@@ -3,9 +3,9 @@ h1. Frequently Asked Questions
 ***
 h2. How do I [post a tweet, get google+ credentials, share LinkedIn network updates, etc] ?
 
-I don't know. I'm not developer support for any of those companies (or others). I've just created a library that signs http requests. 
+I don't know. I'm not developer support for any of those companies (or others). I've just created a library that signs HTTP requests. 
 
-Please don't ask me how to do X with Api Y, I just don't know, don't care and most likely don't have time to search the Api documentation for you. 
+Please don't ask me how to do X with Api Y, I just don't know, don't care and most likely don't have time to search the Api documentation for you.
 
 Yes this is me being rude, but after 2 years straight of answering these questions over email, I'm done. I won't even reply to an email saying "do you know how can I get my facebook friends, look, here's my eclipse project attached" plus a 10mb zip file. You can call me dick or whatever you want. I can live with that.
 
@@ -42,7 +42,7 @@ or use ServiceBuilderAsync with ning http client. You can tune it as you want.
 
 h3. When will you support "INSERT_API_HERE" ?
 
-It's impossible and it's not paid me to make and support myself all APIs you want.
+It's impossible and it's not paid me (except the "donations":https://github.com/scribejava/scribejava/blob/master/donate.md of cause) to make and support myself all APIs you want.
 This is how it works:
 You can implement your own API by extending @Default10Api@ or @Default20Api@ and defining the endpoints. If it has something weird, file a ticket and I'll see what I can do.
 (You can start with https://github.com/scribejava/scribejava/wiki/Custom-Apis)
@@ -51,7 +51,6 @@ You should provide NewApiExample.java to test your PullRequest.
 Next, you will need to provide me user and test application credentials to run this example.
 I do not have any opportunity to register myself in ALL API providers and to register a test application.
 (send them to that email https://github.com/scribejava/scribejava/blob/master/pom.xml#L51)
-
 
 h3. Does Scribe support OAuth 2.0 ? And Facebook's Api ?
 
@@ -63,11 +62,11 @@ No. These protocols differ quite a lot from OAuth 1 and 2. Although I'd love to 
 
 h3. Your work is great! I'd be glad to support your efforts
 
-First of all, Pull Requests are welcome, the second option is https://github.com/scribejava/scribejava/blob/master/donate.md
+First of all, Pull Requests are welcome, the second option is to "donate":https://github.com/scribejava/scribejava/blob/master/donate.md.
 
 h3. Is there a mailing list ?
 
-No. Email me directly at https://github.com/scribejava/scribejava/blob/master/pom.xml#L48
+No. Email me directly at https://github.com/scribejava/scribejava/blob/master/pom.xml#L44
 
 h3. Where can I view javadoc online?
 
