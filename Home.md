@@ -1,1 +1,1 @@
-Welcome to the scribejava wiki!
+Welcome to the ScribeJava wiki!
