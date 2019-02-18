@@ -63,7 +63,7 @@ No. These protocols differ quite a lot from OAuth 1 and 2. Although I'd love to 
 
 h3. Your work is great! I'd be glad to support your efforts
 
-Seems there is no easy way in github to accept donations, and I'm too lazy to set something up. Just be good and help others if they need to, that should do.
+First of all, Pull Requests are welcome, the second option is https://github.com/scribejava/scribejava/blob/master/donate.md
 
 h3. Is there a mailing list ?
 
