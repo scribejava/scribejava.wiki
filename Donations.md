@@ -1,0 +1,1 @@
+You can make donations here https://github.com/scribejava/scribejava/blob/master/donate.md
