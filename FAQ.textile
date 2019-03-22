@@ -38,7 +38,7 @@ if that doesn't work, this website might provide some insight
 
 http://www.rgagnon.com/javadetails/java-0085.html
 
-or use ServiceBuilderAsync with ning http client. You can tune it as you want.
+or use ServiceBuilder with any external http client. You can tune it as you want.
 
 h3. When will you support "INSERT_API_HERE" ?
 
@@ -52,7 +52,7 @@ Next, you will need to provide me user and test application credentials to run t
 I do not have any opportunity to register myself in ALL API providers and to register a test application.
 (send them to that email https://github.com/scribejava/scribejava/blob/master/pom.xml#L51)
 
-h3. Does Scribe support OAuth 2.0 ? And Facebook's Api ?
+h3. Does ScribeJava support OAuth 2.0 ? And Facebook's Api ?
 
 Indeed we do sir! since 1.1.0
 
