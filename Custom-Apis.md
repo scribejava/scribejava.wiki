@@ -45,25 +45,26 @@ public class JimboApi extends DefaultApi10a {
 }
 ```
 
+The default signature type for ScribeJava uses the request's header.  If your API uses query string parameters for the signature, be sure to override getSignatureType method: 
+
+```java
+    @Override
+    public OAuth1SignatureType getSignatureType() {
+        return OAuth1SignatureType.QueryString;
+    }
+
+```
+
 ## Create the Jimbo service
 
 ```java
-final OAuth10aService service = new ServiceBuilder()
-                                .apiKey("6icbcAXyZx67r8uTAUM5Qw")
+final OAuth10aService service = new ServiceBuilder("6icbcAXyZx67r8uTAUM5Qw") //apiKey here
                                 .apiSecret("SCCAdUUc6LXxiazxH3N0QfpNUvlUy84mZ2XZKiv39s")
                                 .build(JimboApi.instance());
 ```
 
-The default signature type for ScribeJava uses the request's header.  If your API uses query string parameters for the signature, be sure to add: 
-
-```java
-
-.signatureType(SignatureType.QueryString)
-
-```
-
-after the apiSecret.
-
 ## That's it!
 
-Well you got it! easy right? 
+Well you got it! easy right?
+
+P.S. Remember, it's a wiki, it's always less or more outdated. Working executable (checked on the compile time) examples are [here](https://github.com/scribejava/scribejava/tree/master/scribejava-apis/src/test/java/com/github/scribejava/apis/examples)
