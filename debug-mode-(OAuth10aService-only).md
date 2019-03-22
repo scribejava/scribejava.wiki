@@ -1,4 +1,4 @@
-# Debug Mode
+# Debug Mode (OAuth10aService only)
 
 **Since scribe 1.3.0** there's a **debug** mode you can use to help yourself (and others) troubleshoot.
 
