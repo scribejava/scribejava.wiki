@@ -5,8 +5,7 @@
 Usage is simple, just add the `debug()` call while you're creating the service like this:
 
 ```
-final OAuth10aService service = new ServiceBuilder()
-                                .apiKey("6icbcAXyZx67r8uTAUM5Qw")
+final OAuth10aService service = new ServiceBuilder("6icbcAXyZx67r8uTAUM5Qw") //apiKey here
                                 .apiSecret("SCCAdUUc6LXxiazxH3N0QfpNUvlUy84mZ2XZKiv39s")
                                 .debug() // here!
                                 .build(TwitterApi.instance());
@@ -17,6 +16,3 @@ Debug will output to `System.out` some interesting information that will help yo
 Also, you don't necessary have to use the default output, since there's another method that accepts an `OutputStream` to send the debugging information, just in case. It's called `debugStream` and, as previously noted, takes an `OutputStream` of your choice.
 
 These are useful weapons to fight the OAuth corner cases, I hope you find them as useful as I do. :)
-
-
-
