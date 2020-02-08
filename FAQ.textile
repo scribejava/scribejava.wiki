@@ -8,6 +8,7 @@ I don't know. I'm not developer support for any of those companies (or others). 
 Please don't ask me how to do X with Api Y, I just don't know, don't care and most likely don't have time to search the Api documentation for you.
 
 Yes this is me being rude, but after 2 years straight of answering these questions over email, I'm done. I won't even reply to an email saying "do you know how can I get my facebook friends, look, here's my eclipse project attached" plus a 10mb zip file.
+
 ***
 h2. About Issues (This is important)
 
