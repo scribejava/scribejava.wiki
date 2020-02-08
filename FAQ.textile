@@ -7,8 +7,7 @@ I don't know. I'm not developer support for any of those companies (or others). 
 
 Please don't ask me how to do X with Api Y, I just don't know, don't care and most likely don't have time to search the Api documentation for you.
 
-Yes this is me being rude, but after 2 years straight of answering these questions over email, I'm done. I won't even reply to an email saying "do you know how can I get my facebook friends, look, here's my eclipse project attached" plus a 10mb zip file. You can call me dick or whatever you want. I can live with that.
-
+Yes this is me being rude, but after 2 years straight of answering these questions over email, I'm done. I won't even reply to an email saying "do you know how can I get my facebook friends, look, here's my eclipse project attached" plus a 10mb zip file.
 ***
 h2. About Issues (This is important)
 
@@ -17,8 +16,6 @@ h3. Features / Fixes
 Please file a ticket for every feature/fix you want. The issue page acts as my TODO list, if it's not there it won't happen.
 
 If something doesn't work for you, you must provide a failing executable example (Just saying "it doesn't work" won't do).
-
-I'm not getting bitchier by the day, it's just that as the number of developers increase I just can't handle all the requests.
 
 I won't debug your whole project so please don't send me that. Thank you
 
@@ -54,7 +51,7 @@ I do not have any opportunity to register myself in ALL API providers and to reg
 
 h3. Does ScribeJava support OAuth 2.0 ? And Facebook's Api ?
 
-Indeed we do sir! since 1.1.0
+Indeed we do! since 1.1.0
 
 h3. Do you support XAuth ? What about OAuth WRAP ?
 
